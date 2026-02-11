@@ -2,7 +2,7 @@
 ```bash
 docker compose up -d
 ```
-> `conf.d/dn-api-dev.conf` and `conf.d/dn-dev.conf` are example of backend and frontend respectively, but you don't have `certificate`. Therefore you need to delete these files, or comment the `443 server` part before you start NGINX server.
+> `conf.d/example.conf` is a example, but you don't have `certificate`. Therefore you need to delete these files, or comment the `443 server` part before you start NGINX server.
 > 
 > `443 server` part:
 > ```nginx
